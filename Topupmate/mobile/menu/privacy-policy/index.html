@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <meta name="description" content="Billsure Privacy Policy - Learn how we collect, use, and protect your data in our VTU app for Nigeria.">
+  <title>Billsure - Privacy Policy</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <style>
+    /* CSS Reset for Cross-Browser Consistency */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif, Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: clamp(10px, 2vw, 15px) clamp(15px, 3vw, 20px);
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar .logo img {
+      width: clamp(40px, 5vw, 50px);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: clamp(10px, 2vw, 20px);
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      font-size: clamp(14px, 1.8vw, 16px);
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #28a745;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: clamp(20px, 3vw, 24px);
+      cursor: pointer;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 50vh;
+      background: linear-gradient(135deg, #28a745, #1e7e34);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(40px, 10vh, 80px) clamp(15px, 3vw, 20px);
+    }
+
+    .hero-content h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: clamp(15px, 2vh, 20px);
+      animation: fadeIn 1s ease-in;
+    }
+
+    .hero-content p {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      max-width: 600px;
+      margin: 0 auto;
+      animation: fadeIn 1.2s ease-in;
+    }
+
+    /* Privacy Policy Content */
+    .privacy-policy {
+      padding: clamp(40px, 8vh, 60px) clamp(15px, 3vw, 20px);
+      background-color: #fff;
+      max-width: 1200px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .privacy-policy h2 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      color: #333;
+      margin-bottom: clamp(20px, 4vh, 30px);
+      text-align: center;
+    }
+
+    .privacy-policy h3 {
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      color: #28a745;
+      margin: clamp(15px, 2vh, 20px) 0 clamp(10px, 1.5vh, 15px);
+    }
+
+    .privacy-policy p, .privacy-policy ul {
+      font-size: clamp(0.9rem, 1.8vw, 1rem);
+      color: #555;
+      margin-bottom: clamp(10px, 2vh, 15px);
+      line-height: 1.8;
+    }
+
+    .privacy-policy ul {
+      list-style: disc;
+      padding-left: clamp(20px, 3vw, 30px);
+    }
+
+    .privacy-policy a {
+      color: #28a745;
+      text-decoration: none;
+    }
+
+    .privacy-policy a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .footer {
+      padding: clamp(30px, 6vh, 40px) clamp(15px, 3vw, 20px);
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+    }
+
+    .footer a {
+      color: #28a745;
+      text-decoration: none;
+      margin: 0 clamp(8px, 1.5vw, 10px);
+      font-size: clamp(0.9rem, 1.8vw, 1rem);
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .footer p {
+      margin-top: clamp(15px, 2vh, 20px);
+      font-size: clamp(0.8rem, 1.5vw, 0.9rem);
+    }
+
+    .social-icons {
+      margin: clamp(10px, 2vh, 15px) 0;
+    }
+
+    .social-icons a {
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      margin: 0 clamp(5px, 1vw, 8px);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      opacity: 0;
+      transition: opacity 0.8s ease-in;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+      .navbar {
+        padding: clamp(8px, 2vw, 12px) clamp(10px, 2.5vw, 15px);
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: clamp(50px, 10vh, 60px);
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        padding: clamp(15px, 3vh, 20px);
+        flex-direction: column;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        z-index: 999;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        margin: clamp(8px, 1.5vh, 10px) 0;
+        font-size: clamp(16px, 3vw, 18px);
+      }
+
+      .hero {
+        min-height: 40vh;
+        padding: clamp(30px, 8vh, 50px) clamp(10px, 2.5vw, 15px);
+      }
+
+      .hero-content h1 {
+        font-size: clamp(1.5rem, 4.5vw, 2.5rem);
+      }
+
+      .hero-content p {
+        font-size: clamp(0.9rem, 2.2vw, 1.1rem);
+      }
+
+      .privacy-policy h2 {
+        font-size: clamp(1.5rem, 3.5vw, 2rem);
+      }
+
+      .privacy-policy h3 {
+        font-size: clamp(1rem, 2.2vw, 1.3rem);
+      }
+
+      .privacy-policy p, .privacy-policy ul {
+        font-size: clamp(0.85rem, 1.6vw, 0.95rem);
+      }
+    }
+
+    /* Large Desktop View */
+    @media (min-width: 1200px) {
+      .hero {
+        padding: clamp(60px, 12vh, 100px) clamp(20px, 5vw, 40px);
+      }
+
+      .privacy-policy {
+        max-width: 1400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="menu-toggle">
+      <i class="fas fa-bars"></i>
+    </div>
+    
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Privacy Policy</h1>
+      <p>Your privacy matters to us at Billsure. Learn how we protect your data.</p>
+    </div>
+  </section>
+
+  <!-- Privacy Policy Content -->
+  <section class="privacy-policy fade-in">
+    <h2>Billsure Privacy Policy</h2>
+    <p>Last Updated: June 25, 2025</p>
+
+    <h3>1. Introduction</h3>
+    <p>Billsure is a Virtual Top-Up (VTU) application for airtime, data, and bill payments in Nigeria. We are committed to safeguarding your privacy and ensuring your personal information is protected. This Privacy Policy explains how we collect, use, and store your data when you create an account and use our app. By using Billsure, you agree to the practices described herein.</p>
+
+    <h3>2. Age Restriction</h3>
+    <p>Billsure is intended for users aged 18 and older. We do not knowingly collect personal information from individuals under 18. If we discover that a user under 18 has created an account, we will terminate the account and delete all associated data. If you are a parent or guardian and believe your child has provided us with data, please contact us at <a href="mailto:info@Billsure.com.ng">info@Billsure.com.ng</a>.</p>
+
+    <h3>3. Account Creation</h3>
+    <p>To use Billsure, you must create an account, as our app requires login for all services, including airtime top-ups, data purchases, and bill payments. During account creation, we collect:</p>
+    <ul>
+      <li><strong>Personal Information:</strong> Full name, phone number, email address, and a secure password.</li>
+     
+    <p>You are responsible for maintaining the confidentiality of your account credentials and notifying us immediately of any unauthorized access.</p>
+
+    <h3>4. Information We Collect</h3>
+    <p>We collect the following data to provide our services:</p>
+    <ul>
+      <li><strong>Account Information:</strong> Data provided during registration, as described above.</li>
+      <li><strong>Transaction Data:</strong> Details of your airtime top-ups, data purchases, and bill payments, including network provider, amount, and timestamp.</li>
+      
+    </ul>
+
+    <h3>5. How We Use Your Information</h3>
+    <p>We use your data solely to:</p>
+    <ul>
+      <li>Facilitate account creation and login.</li>
+      <li>Process transactions for airtime, data, and bill payments.</li>
+      <li>Provide customer support and respond to your inquiries.</li>
+      <li>Enhance app functionality and user experience through analytics.</li>
+      <li>Send transactional notifications (e.g., payment confirmations).</li>
+      <li>Detect and prevent fraud, unauthorized access, or security breaches.</li>
+      <li>Comply with legal obligations under the Nigeria Data Protection Regulation (NDPR) and other applicable laws.</li>
+    </ul>
+
+    <h3>6. Data Sharing and Disclosure</h3>
+    <p>We do not share, sell, or disclose your personal information to any third parties, except as required by law. For example, we may disclose data to legal authorities if compelled by a court order or to protect our rights, safety, or property. All transactions are processed directly through secure payment gateways, and we do not share your payment details with external entities.</p>
+
+    <h3>7. Data Security</h3>
+    <p>We employ industry-standard security measures, including encryption, secure servers, and access controls, to protect your data. However, no system is entirely secure. We recommend using a strong, unique password and enabling two-factor authentication (if available) to enhance your account security.</p>
+
+    <h3>8. Your Rights</h3>
+    <p>Under the NDPR, you have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the data we hold about you.</li>
+      <li><strong>Correction:</strong> Update inaccurate or incomplete data.</li>
+      <li><strong>Deletion:</strong> Request deletion of your data, subject to legal retention requirements.</li>
+      <li><strong>Objection:</strong> Object to certain data processing activities.</li>
+      <li><strong>Complaint:</strong> Lodge a complaint with the National Information Technology Development Agency (NITDA).</li>
+    </ul>
+    <p>To exercise these rights, contact us at <a href="mailto:info@Billsure.com.ng">info@Billsure.com.ng</a>.</p>
+
+    <h3>10. Changes to This Policy</h3>
+    <p>We may update this Privacy Policy to reflect changes in our practices or legal requirements. Updates will be communicated via email or in-app notifications. Continued use of the app after changes implies acceptance of the revised policy.</p>
+
+ 
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div>
+      <a href="mailto:info@Billsure.com.ng">Contact Us</a>
+      <a href="private-policy.html">Privacy Policy</a>
+      <a href="delete-account.html">Delete Account Policy</a>
+    </div>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+    <p> Developed by GCUBED International .</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Menu Toggle for Mobile
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      menuToggle.innerHTML = navLinks.classList.contains('active') ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+        navLinks.classList.remove('active');
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+      });
+    });
+
+    // Fade-in Animation with Fallback
+    if ('IntersectionObserver' in window) {
+      const fadeElements = document.querySelectorAll('.fade-in');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+
+      fadeElements.forEach(element => observer.observe(element));
+    } else {
+      // Fallback for older browsers
+      document.querySelectorAll('.fade-in').forEach(element => {
+        element.classList.add('visible');
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"status":true,"message":"Account reserved","data":{"reference":"R-MKPYBMYGAS","account":[{"account_number":"6027325440","account_name":"Billsure-Bilkisu Yusuf","bank_name":"SafeHaven Bank","bank_id":"SAFEHAVEN","created_at":"2025-09-12 10:08:52"}],"meta":{"firstName":"Bilkisu","lastName":"Yusuf","email":"mydesignme.ng@gmail.com"}}}

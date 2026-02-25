@@ -1,0 +1,1 @@
+{"network":"MTN","request-id":"DATA_68d5bc9c96252","amount":"485","dataplan":"1GB","status":"process","message":"Transaction on process MTN GIFTING 1GB to 07035060638","phone_number":"07035060638","oldbal":"1574.45","newbal":1089.450000000000045474735088646411895751953125,"system":"API","wallet_vending":"wallet","plan_type":"GIFTING"}

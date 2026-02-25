@@ -1,0 +1,1 @@
+{"status":"fail","Status":"fail","error":"You do not have an active sim to dispense plan.","msg":"You do not have an active sim to dispense plan.","transaction_ref":"TXN-1766783058-8.7683-e3f047be-7509"}

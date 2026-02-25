@@ -1,0 +1,1 @@
+{"status":true,"data":{"current_status":"success","reference":"8f9710471c7ddfa384bc","msg":"Y'ello! You have gifted 1GB to 2348160503762. Share link https:\/\/mtnapp.page.link\/myMTNNGApp with 2348160503762 to download the new MyMTN app for exciting offers.","balance_after":0,"amount":0}}
